@@ -4,143 +4,47 @@
   
   <channel>
     
-    <title>پادکست نیکآموز</title>
-    
-    <link>https://nikamooz.tech</link>
-    
-    <language>fa-IR</language>
-    
-    <copyright>© 2026 nikamooz.tech</copyright>
+    <title>پادکست نیکآموز</title><link>https://nikamooz.tech</link><language>fa-IR</language><copyright>© 2026 nikamooz.tech</copyright>
     
     <description>پادکستی فارسی برای مدیرانی که میخواهند هوش مصنوعی، هوش تجاری، تحلیل داده، دریاچه داده و حکمرانی داده را به تصمیمهای بهتر و ارزش واقعی کسبوکار تبدیل کنند.</description>
     
-    <itunes:author>nikamooz.tech</itunes:author>
+    <itunes:author>nikamooz.tech</itunes:author><itunes:owner><itunes:name>nikamooz.tech</itunes:name><itunes:email>nikamooz.news@gmail.com</itunes:email></itunes:owner>
     
-    <itunes:owner>
-      
-      <itunes:name>nikamooz.tech</itunes:name>
-      
-      <itunes:email>nikamooz.news@gmail.com</itunes:email>
-      
-    </itunes:owner>
+    <itunes:summary>تحلیلهای کوتاه و کاربردی برای مدیران در حوزه هوش مصنوعی، هوش تجاری، تحلیل داده، دریاچه داده و حکمرانی داده.</itunes:summary><itunes:explicit>false</itunes:explicit><itunes:type>episodic</itunes:type>
     
-    <itunes:summary>تحلیلهای کوتاه و کاربردی برای مدیران در حوزه هوش مصنوعی، هوش تجاری، تحلیل داده، دریاچه داده و حکمرانی داده.</itunes:summary>
-    
-    <itunes:explicit>false</itunes:explicit>
-    
-    <itunes:type>episodic</itunes:type>
-    
-    <itunes:category text="Technology" />
-    
-    <itunes:category text="Business" />
+    <itunes:category text="Technology" /><itunes:category text="Business" />
     
     <itunes:image href="https://drive.google.com/uc?export=download&amp;id=1TBS-Mu6cwJFeju5dfBt09Xq8AocJcpWh" />
     
-    <image>
-      
-      <url>https://drive.google.com/uc?export=download&amp;id=1TBS-Mu6cwJFeju5dfBt09Xq8AocJcpWh</url>
-      
-      <title>پادکست نیکآموز</title>
-      
-      <link>https://nikamooz.tech</link>
-      
-    </image>
+    <image><url>https://drive.google.com/uc?export=download&amp;id=1TBS-Mu6cwJFeju5dfBt09Xq8AocJcpWh</url><title>پادکست نیکآموز</title><link>https://nikamooz.tech</link></image>
     
     <item>
       
-      <title>حکمرانی داده چیست و چرا باید قبل از هوش مصنوعی شروع شود؟</title>
+      <title>حکمرانی داده چیست و چرا باید قبل از هوش مصنوعی شروع شود؟</title><description>در این قسمت بررسی میکنیم حکمرانی داده چیست، چه تفاوتی با مدیریت داده دارد و چرا پیشنیاز تصمیمگیری دادهمحور، هوش تجاری و پروژههای هوش مصنوعی است.</description>
       
-      <description>در این قسمت بررسی میکنیم حکمرانی داده چیست، چه تفاوتی با مدیریت داده دارد و چرا پیشنیاز تصمیمگیری دادهمحور، هوش تجاری و پروژههای هوش مصنوعی است.</description>
+      <pubDate>Wed, 23 Dec 2026 10:00:00 +0330</pubDate><guid isPermaLink="false">nikamooz-episode-001-data-governance-2026-12-23</guid><link>https://nikamooz.tech/podcast/episode-001</link>
       
-      <pubDate>Wed, 23 Dec 2026 10:00:00 +0330</pubDate>
+      <itunes:title>حکمرانی داده چیست و چرا باید قبل از هوش مصنوعی شروع شود؟</itunes:title><itunes:author>nikamooz.tech</itunes:author><itunes:summary>نگاهی کوتاه و مدیریتی به حکمرانی داده و نقش آن در موفقیت هوش مصنوعی.</itunes:summary><itunes:duration>00:05:36</itunes:duration><itunes:episodeType>full</itunes:episodeType><itunes:episode>1</itunes:episode>
       
-      <guid isPermaLink="false">nikamooz-episode-001-data-governance-2026-12-23</guid>
-      
-      <link>https://nikamooz.tech/podcast/episode-001</link>
-      
-      <itunes:title>حکمرانی داده چیست و چرا باید قبل از هوش مصنوعی شروع شود؟</itunes:title>
-      
-      <itunes:author>nikamooz.tech</itunes:author>
-      
-      <itunes:summary>نگاهی کوتاه و مدیریتی به حکمرانی داده و نقش آن در موفقیت هوش مصنوعی.</itunes:summary>
-      
-      <itunes:duration>00:05:36</itunes:duration>
-      
-      <itunes:episodeType>full</itunes:episodeType>
-      
-      <itunes:episode>1</itunes:episode>
-      
-      <itunes:image href="https://drive.google.com/uc?export=download&amp;id=1TBS-Mu6cwJFeju5dfBt09Xq8AocJcpWh" />
-      
-      <enclosure url="https://drive.google.com/uc?export=download&amp;id=1DW0DuNExw4cMY5AUSp6bghC3NC9jM7lA" length="5371237" type="audio/mpeg" />
+      <itunes:image href="https://drive.google.com/uc?export=download&amp;id=1TBS-Mu6cwJFeju5dfBt09Xq8AocJcpWh" /><enclosure url="https://drive.google.com/uc?export=download&amp;id=1DW0DuNExw4cMY5AUSp6bghC3NC9jM7lA" length="5371237" type="audio/mpeg" />
       
     </item>
     
     <item>
       
-      <title>آزمایش زنجیره انتشار: کیفیت داده، پیشنیاز هوش مصنوعی</title>
+      <title>آزمایش زنجیره انتشار: کیفیت داده، پیشنیاز هوش مصنوعی</title><description>در این اجرای آزمایشی، بررسی میکنیم چرا کیفیت و حکمرانی داده پیشنیاز هوش مصنوعی و تصمیمگیری مدیران است.</description>
       
-      <description>در این اجرای آزمایشی، بررسی میکنیم چرا کیفیت و حکمرانی داده پیشنیاز هوش مصنوعی و تصمیمگیری مدیران است.</description>
+      <pubDate>Wed, 23 Dec 2026 10:12:00 +0330</pubDate><guid isPermaLink="false">nikamooz-episode-002-manual-test-data-quality-2026-12-23-1012</guid><link>https://nikamooz.tech/podcast/episode-002</link>
       
-      <pubDate>Wed, 23 Dec 2026 10:12:00 +0330</pubDate>
+      <itunes:title>آزمایش زنجیره انتشار: کیفیت داده، پیشنیاز هوش مصنوعی</itunes:title><itunes:author>nikamooz.tech</itunes:author><itunes:summary>اجرای آزمایشی زنجیره تولید صوت، آرشیو Drive و انتشار RSS برای مدیران.</itunes:summary><itunes:duration>00:03:30</itunes:duration><itunes:episodeType>full</itunes:episodeType><itunes:episode>2</itunes:episode>
       
-      <guid isPermaLink="false">nikamooz-episode-002-manual-test-data-quality-2026-12-23-1012</guid>
-      
-      <link>https://nikamooz.tech/podcast/episode-002</link>
-      
-      <itunes:title>آزمایش زنجیره انتشار: کیفیت داده، پیشنیاز هوش مصنوعی</itunes:title>
-      
-      <itunes:author>nikamooz.tech</itunes:author>
-      
-      <itunes:summary>اجرای آزمایشی زنجیره تولید صوت، آرشیو Drive و انتشار RSS برای مدیران.</itunes:summary>
-      
-      <itunes:duration>00:03:30</itunes:duration>
-      
-      <itunes:episodeType>full</itunes:episodeType>
-      
-      <itunes:episode>2</itunes:episode>
-      
-      <itunes:image href="https://drive.google.com/uc?export=download&amp;id=1nDtM-e0KIF50mG1vXumr9Gzfcw0FGHpY" />
-      
-      <enclosure url="https://drive.google.com/uc?id=14o-gIitVCiMjBmdrW2glVjoyBRjkg6bF&amp;export=download" length="3362736" type="audio/mpeg" />
+      <itunes:image href="https://drive.google.com/uc?export=download&amp;id=1KRnswJNa1LbH5dury1k7IwX9fXF7bkii" /><enclosure url="https://drive.google.com/uc?id=14o-gIitVCiMjBmdrW2glVjoyBRjkg6bF&amp;export=download" length="3362736" type="audio/mpeg" />
       
     </item>
     
   </channel>
   
 </rss>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 
 
