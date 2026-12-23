@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd">
+  
+<channel>
+  
+<title>پادکست نیکآموز</title>
+  
+<link>https://nikamooz.tech</link>
+  
+<language>fa-IR</language>
+  
+<description>پادکستی فارسی برای مدیران درباره هوش مصنوعی، هوش تجاری، تحلیل داده، دریاچه داده و حکمرانی داده.</description>
+  
+<itunes:author>nikamooz.tech</itunes:author>
+  
+<itunes:owner><itunes:name>nikamooz.tech</itunes:name><itunes:email>nikamooz.news@gmail.com</itunes:email></itunes:owner>
+  
+<itunes:explicit>false</itunes:explicit>
+  
+<itunes:type>episodic</itunes:type>
+  
+<itunes:category text="Technology" />
+  
+<item>
+  
+<title>حکمرانی داده چیست و چرا باید قبل از هوش مصنوعی شروع شود؟</title>
+  
+<description>نگاهی کوتاه و مدیریتی به حکمرانی داده و نقش آن در موفقیت هوش مصنوعی.</description>
+  
+<pubDate>Wed, 23 Dec 2026 10:00:00 +0330</pubDate>
+  
+<guid isPermaLink="false">nikamooz-episode-001-data-governance-2026-12-23</guid>
+  
+<link>https://nikamooz.tech/podcast/episode-001</link>
+  
+<itunes:author>nikamooz.tech</itunes:author>
+  
+<itunes:summary>نگاهی کوتاه و مدیریتی به حکمرانی داده و نقش آن در موفقیت هوش مصنوعی.</itunes:summary>
+  
+<itunes:duration>00:05:36</itunes:duration>
+  
+<itunes:episodeType>full</itunes:episodeType>
+  
+<itunes:episode>1</itunes:episode>
+  
+<enclosure url="https://drive.google.com/uc?export=download&amp;id=1DW0DuNExw4cMY5AUSp6bghC3NC9jM7lA" length="5371237" type="audio/mpeg" />
+  
+</item>
+  
+</channel>
+  
+</rss>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
